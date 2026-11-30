@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- The README says the price is by the Keepa token, in both languages, in place of the price of one product.
+
 ## 0.2.0
 
 - The skill buys a product through the raw door, `cx raw keepa --path /product`, asking for history, statistics, offers, the Buy Box and the rating, and says to leave out what a question does not need. It no longer names `cx get` or the typed product paths, and says where a product fetched before is found.
