@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2
+
+- The package depends on `cx-sources` `^0.2.0`, the first version whose skill says how a product bought before is found in its `.ask.json` record, which this package's skill sends cx to. `^0.1.3` kept it at 0.1.12.
+
 ## 0.2.1
 
 - The README says the price is by the Keepa token, in both languages, in place of the price of one product.
