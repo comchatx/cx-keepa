@@ -22,7 +22,7 @@ Never name `key`; the gate attaches the credential. Admission refusals state the
 
 ## Retained raw consumption
 
-These amounts record past replies, not a price list for future requests. Every raw request reserves 50 tokens; settlement uses the supplier's stated consumption.
+These amounts record past replies, not a price list for future requests. On the platform's key a raw request reserves 50 tokens and settles at the supplier's stated consumption; on the seller's own key Keepa meters the request on the seller's plan, and ComChatX reserves and settles nothing. A failed reply may carry no usable `tokensConsumed`.
 
 | Route | Retained consumption |
 |---|---|

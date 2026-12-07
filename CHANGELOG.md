@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.3
+
+- The skill and the raw routes say the 50-token reserve and its settling are the platform's key's; on the seller's own key Keepa meters the call on the seller's plan and ComChatX reserves and settles nothing, and a failed reply may carry no usable `tokensConsumed`. The product file says `buyBoxStats.percentageWon` is Keepa's approximation over the stats interval, not who wins now.
+
 ## 0.2.2
 
 - The package depends on `cx-sources` `^0.2.0`, the first version whose skill says how a product bought before is found in its `.ask.json` record, which this package's skill sends cx to. `^0.1.3` kept it at 0.1.12.
