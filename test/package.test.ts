@@ -49,3 +49,17 @@ it("teaches every Keepa call through the raw door: no shipped file names `cx get
   expect(readFileSync(join(ROOT, "skills/keepa/SKILL.md"), "utf8")).toContain("cx raw keepa --method GET --path /product --query domain=1 --query asin=ASIN");
   expect((manifest.comchatx as { source?: Record<string, unknown> }).source).not.toHaveProperty("aspects");
 });
+
+it("says the 50-token reserve is the platform key's alone, that the seller's own key is metered by Keepa with nothing reserved here, and what `percentageWon` is", () => {
+  const read = (path: string): string => readFileSync(join(ROOT, path), "utf8");
+  const shipped = ["skills", "prompts"].flatMap((directory) => walk(join(ROOT, directory)));
+  for (const file of shipped) expect(readFileSync(file, "utf8"), relative(ROOT, file)).not.toMatch(/Every (raw request|call) reserves/);
+  for (const path of ["skills/keepa/SKILL.md", "skills/keepa/references/raw-routes.md"]) {
+    expect(read(path), path).toMatch(/On the platform's key,? a (call|raw request) reserves 50 tokens/);
+    expect(read(path), path).toMatch(/seller's (own )?(key|plan)[^.]*ComChatX reserves and settles nothing/);
+    expect(read(path), path).toContain("A failed reply may carry no usable `tokensConsumed`.");
+  }
+  const product = read("skills/keepa/references/product-file.md");
+  expect(product).toContain("https://github.com/keepacom/api_backend/blob/683bfa839b84d172a156085bda0b29ce8c3eee45/src/main/java/com/keepa/api/backend/structs/Stats.java");
+  expect(product).toContain("\"an approximation of the percentage the seller won the buy box\": history over that interval, not who wins now.");
+});
