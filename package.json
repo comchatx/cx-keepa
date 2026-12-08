@@ -1,6 +1,6 @@
 {
   "name": "cx-keepa",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Tracks and reviews price, BSR and Buy Box, yours and rivals'.",
   "license": "MIT",
   "author": "ComChatX",
@@ -74,24 +74,7 @@
         "zh": "查看【ASIN】在美国站的销量比去年同期高还是低"
       }
     },
-    "builds": [
-      {
-        "on": "@comchatx/cx-schedule",
-        "need": "optional",
-        "why": {
-          "en": "Reviews your products and rivals' on a schedule.",
-          "zh": "用于按你定的时间，替你复盘竞品和你的商品。"
-        }
-      },
-      {
-        "on": "cx-amazon-seller",
-        "need": "optional",
-        "why": {
-          "en": "Tells cx from the start that you sell on Amazon.",
-          "zh": "用于让 cx 从第一条消息起就知道你在亚马逊开店。"
-        }
-      }
-    ],
+    "builds": [],
     "source": {
       "name": "keepa",
       "ownKey": {

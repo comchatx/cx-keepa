@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.4
+
+- `comchatx.builds` no longer lists `@comchatx/cx-schedule`, `cx-amazon-seller`: nothing in the package uses them.
+
 ## 0.2.3
 
 - The skill and the raw routes say the 50-token reserve and its settling are the platform's key's; on the seller's own key Keepa meters the call on the seller's plan and ComChatX reserves and settles nothing, and a failed reply may carry no usable `tokensConsumed`. The product file says `buyBoxStats.percentageWon` is Keepa's approximation over the stats interval, not who wins now.
