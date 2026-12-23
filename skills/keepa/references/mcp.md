@@ -4,7 +4,7 @@ Keepa runs an MCP server, and it is carried here whole: the tools, their descrip
 
 ## Calling a tool
 
-Call a tool from a codemode script, as `await tools.mcp__keepa__<name>({ ... })`; the result arrives whole there. Called directly, outside a script, a tool answers `Tool mcp__keepa__<name> not found`. A script told `tools.mcp__keepa__<name> does not exist` means Keepa's server did not connect when the session started.
+Call a tool from a codemode script, as `await tools.mcp__keepa__<name>({ ... })`; the result arrives whole there. Called directly, a tool answers `Tool mcp__keepa__<name> is not available as a direct tool call`. A script told `tools.mcp__keepa__<name> does not exist` means Keepa's server did not connect when the session started.
 
 ## Money
 

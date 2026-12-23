@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.5
+
+- The skill says where a seller id's shop name is read, and the raw routes say one lookup takes 1 token. The product file says its times are UTC and the computer's clock is in the seller's time zone.
+- The skill no longer says that a marketplace the seller did not name is not known, nor that an installed skill is not an enabled source.
+- The MCP reference quotes pi 1.11.0's answer to a direct call of a tool.
+
 ## 0.2.4
 
 - `comchatx.builds` no longer lists `@comchatx/cx-schedule`, `cx-amazon-seller`: nothing in the package uses them.
