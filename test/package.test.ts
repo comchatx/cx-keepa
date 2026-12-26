@@ -43,6 +43,10 @@ it("ships its skills, its templates, its READMEs and its license, and nothing el
   expect(manifest.files).toEqual(["skills", "prompts", "README.zh-CN.md"]);
 });
 
+it("states the estimate in tokens per product beside the existing key terms", () => {
+  expect(manifest.comchatx).toMatchObject({ source: { name: "keepa", each: { units: 12, of: { en: "product", zh: "商品" } }, ownKey: { en: expect.any(String), zh: expect.any(String) } } });
+});
+
 it("teaches every Keepa call through the raw door: no shipped file names `cx get`, `cx estimate` or a typed product path, and the manifest names no typed aspects", () => {
   const shipped = ["skills", "prompts"].flatMap((directory) => walk(join(ROOT, directory)));
   for (const file of shipped) expect(readFileSync(file, "utf8"), relative(ROOT, file)).not.toMatch(/cx (get|estimate)\b|amazon\/(us|jp|<market>)\/(ASIN|<asin>)\/product/);
