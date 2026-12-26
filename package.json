@@ -1,6 +1,6 @@
 {
   "name": "cx-keepa",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "description": "Tracks and reviews price, BSR and Buy Box, yours and rivals'.",
   "license": "MIT",
   "author": "ComChatX",
@@ -77,6 +77,10 @@
     "builds": [],
     "source": {
       "name": "keepa",
+      "each": {
+        "units": 12,
+        "of": { "en": "product", "zh": "商品" }
+      },
       "ownKey": {
         "en": "Usage is billed to your balance. You can also use your own Keepa API Key.",
         "zh": "按用量从余额扣费，也可以使用你自己的 Keepa API Key。"
