@@ -2,7 +2,7 @@
 
 ## 0.2.5
 
-- `comchatx.source.each` says a product costs about 12 Keepa tokens, so the Plugins page can price one.
+- `comchatx.source.each` says a full look at a product costs up to about 12 Keepa tokens, so the Plugins page can price one.
 
 ## 0.2.4
 
