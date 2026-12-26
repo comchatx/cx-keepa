@@ -28,6 +28,7 @@ These amounts record past replies, not a price list for future requests. On the 
 |---|---|
 | `/query` finder page | 11 tokens |
 | `/search` | 10 tokens |
+| `/seller` | 1 token |
 | `/seller` with storefront | 10 tokens |
 | `/bestsellers` | 50 tokens |
 | `/deal` page | 5 tokens |

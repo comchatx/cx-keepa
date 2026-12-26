@@ -1,6 +1,6 @@
 # Reading a Keepa product file
 
-Run these JavaScript conversions on the file's values. UTC is the time basis. `null`, `0` and `-1` are absent field dates, not dates to display; other negative Keepa minutes predate 2011.
+Run these JavaScript conversions on the file's values. Its times are UTC; this computer's clock is in the seller's time zone. `null`, `0` and `-1` are absent field dates, not dates to display; other negative Keepa minutes predate 2011.
 
 ## Clocks and units
 
